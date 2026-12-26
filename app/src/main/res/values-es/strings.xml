@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_name">Actualizador</string>
+    <string name="app_maps">Mapas</string>
+    <string name="not_installed">No instalada</string>
+    <string name="installed">Instalada: %1$s</string>
+    <string name="car_yes">Instalada como la acepta Android Auto</string>
+    <string name="car_no">Android Auto la ocultará: se instaló de otra forma. Vuelve a instalarla desde aquí.</string>
+    <string name="reinstall">Volver a instalar</string>
+    <string name="up_to_date">Al día</string>
+    <string name="shizuku_ready">Shizuku está listo</string>
+    <string name="shizuku_off">Arranca Shizuku para instalar actualizaciones.</string>
+    <string name="shizuku_denied">Shizuku no deja usar esta app. Permítela en la app de Shizuku.</string>
+    <string name="no_system_installer">Este móvil no tiene el instalador de Google, así que Android Auto no aceptaría la app.</string>
+    <string name="problem_network">No se ha podido conectar con GitHub.</string>
+    <string name="problem_download">La descarga ha fallado. Inténtalo otra vez.</string>
+    <string name="problem_bad_file">El archivo no es el esperado y se ha borrado.</string>
+    <string name="problem_installer">No se ha podido abrir el instalador. Revisa Shizuku e inténtalo otra vez.</string>
+    <string name="install">Descargar e instalar</string>
+    <string name="available">Hay una versión nueva: %1$s (%2$s).</string>
+    <string name="step_permission">Esperando el permiso de Shizuku</string>
+    <string name="step_download">Descargando</string>
+    <string name="step_install">Abriendo el instalador. Confirma ahí.</string>
+    <string name="done">Actualizada</string>
+    <string name="shizuku_open">Abrir Shizuku</string>
+    <string name="card_permissions">1. Permisos</string>
+    <string name="card_search">2. Buscar actualizaciones</string>
+    <string name="card_install">3. Instalar</string>
+    <string name="check">Buscar actualizaciones</string>
+    <string name="shizuku_will_ask">Shizuku está en marcha. Esta app necesita tu permiso para usarlo.</string>
+    <string name="shizuku_allow">Dar permiso</string>
+    <string name="nothing_to_install">No hay nada que instalar.</string>
+    <string name="permission_first">Antes, da el permiso en el paso 1.</string>
+    <string name="install_explained">Descarga el archivo, lo comprueba y abre el instalador de Android, donde confirmas.</string>
+</resources>

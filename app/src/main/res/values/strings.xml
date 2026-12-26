@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_name">Updater</string>
+    <string name="app_maps">Maps</string>
+    <string name="not_installed">Not installed</string>
+    <string name="installed">Installed: %1$s</string>
+    <string name="car_yes">Installed in the way Android Auto accepts</string>
+    <string name="car_no">Android Auto will hide it: it was installed another way. Install it again from here.</string>
+    <string name="reinstall">Install again</string>
+    <string name="up_to_date">Up to date</string>
+    <string name="shizuku_ready">Shizuku is ready</string>
+    <string name="shizuku_off">Start Shizuku to install updates.</string>
+    <string name="shizuku_denied">Shizuku denies this app. Allow it in the Shizuku app.</string>
+    <string name="no_system_installer">This phone does not have Google’s installer, so Android Auto would not accept the app.</string>
+    <string name="problem_network">GitHub could not be reached.</string>
+    <string name="problem_download">The download failed. Try again.</string>
+    <string name="problem_bad_file">The file is not the expected one and was deleted.</string>
+    <string name="problem_installer">The installer could not be opened. Check Shizuku and try again.</string>
+    <string name="install">Download and install</string>
+    <string name="available">Version %1$s is available (%2$s).</string>
+    <string name="step_permission">Waiting for Shizuku’s permission</string>
+    <string name="step_download">Downloading</string>
+    <string name="step_install">Opening the installer. Confirm there.</string>
+    <string name="done">Updated</string>
+    <string name="shizuku_open">Open Shizuku</string>
+    <string name="card_permissions">1. Permissions</string>
+    <string name="card_search">2. Look for updates</string>
+    <string name="card_install">3. Install</string>
+    <string name="check">Look for updates</string>
+    <string name="shizuku_will_ask">Shizuku is running. This app needs your permission to use it.</string>
+    <string name="shizuku_allow">Give permission</string>
+    <string name="nothing_to_install">There is nothing to install.</string>
+    <string name="permission_first">First give the permission in step 1.</string>
+    <string name="install_explained">It downloads the file, checks it and opens Android’s installer, where you confirm.</string>
+</resources>
