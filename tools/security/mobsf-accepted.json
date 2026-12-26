@@ -1,0 +1,6 @@
+{
+  "high": {
+    "certificate: Missing Code Signing certificate": "CI scans the release build before it is signed; the release workflow signs it."
+  },
+  "permission": {}
+}
