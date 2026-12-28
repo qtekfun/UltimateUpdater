@@ -40,7 +40,7 @@ The screen has three cards: **1. Permissions** (Shizuku), **2. Look for updates*
 
 ## What runs with Shizuku's rights
 
-One class, [`InstallerService`](app/src/main/kotlin/com/qtekfun/ultimateupdater/InstallerService.kt), with one operation: this command, with a
+One class, [`InstallerService`](app/src/main/kotlin/com/alforjadigital/ultimateupdater/InstallerService.kt), with one operation: this command, with a
 file of this app's own cache as `<file>`. Any other address is refused, and no shell interprets it.
 
 ```

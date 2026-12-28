@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-package com.qtekfun.ultimateupdater;
+package com.alforjadigital.ultimateupdater;
 
 interface IInstaller {
     /** Reserved by Shizuku: ends the process. */

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-package com.qtekfun.ultimateupdater
+package com.alforjadigital.ultimateupdater
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -17,7 +17,7 @@ data class Target(
     companion object {
         val MAPS = Target(
             repo = "qtekfun/UltimateMaps",
-            packageName = "com.qtekfun.ultimatemaps.play",
+            packageName = "com.alforjadigital.ultimatemaps.play",
             suffix = "-play.apk",
             certificate = "3d6fcda74644ca3d45635f4082ee56ecc386c3cf3d69a3ec081e9821ec48bdf8",
         )
