@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.1] - 2026-12-29
+
+### Changed
+- New package name: `com.alforjadigital.ultimateupdater`. Android sees a new app: it installs next to the old one and does not take its data.
+
 ## [0.1.0] - 2026-12-26
 
 ### Added
