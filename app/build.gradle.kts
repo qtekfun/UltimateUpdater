@@ -8,13 +8,13 @@ plugins {
 }
 
 android {
-    namespace = "com.qtekfun.ultimateupdater"
+    namespace = "com.alforjadigital.ultimateupdater"
     compileSdk {
         version = release(37) { minorApiLevel = 1 }
     }
 
     defaultConfig {
-        applicationId = "com.qtekfun.ultimateupdater"
+        applicationId = "com.alforjadigital.ultimateupdater"
         minSdk = 31
         targetSdk = 37
         versionCode = providers.gradleProperty("appVersionCode").get().toInt()

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-package com.qtekfun.ultimateupdater
+package com.alforjadigital.ultimateupdater
 
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
@@ -57,10 +57,10 @@ class ReleasesTest {
 
     @Test
     fun `the privileged command only accepts a file of this app`() {
-        val uri = "content://com.qtekfun.ultimateupdater.files/apk/maps-1.1.0-rc.3.apk"
+        val uri = "content://com.alforjadigital.ultimateupdater.files/apk/maps-1.1.0-rc.3.apk"
         assertTrue(InstallCommand.of(uri).orEmpty().contains(uri))
         assertNull(InstallCommand.of("content://media/external/file/1"))
         assertNull(InstallCommand.of("$uri; reboot"))
-        assertNull(InstallCommand.of("content://com.qtekfun.ultimateupdater.files/apk/../x.apk"))
+        assertNull(InstallCommand.of("content://com.alforjadigital.ultimateupdater.files/apk/../x.apk"))
     }
 }

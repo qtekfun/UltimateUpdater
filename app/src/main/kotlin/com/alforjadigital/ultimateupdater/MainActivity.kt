@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-package com.qtekfun.ultimateupdater
+package com.alforjadigital.ultimateupdater
 
 import android.content.ActivityNotFoundException
 import android.content.Intent

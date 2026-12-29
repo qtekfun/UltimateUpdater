@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-package com.qtekfun.ultimateupdater
+package com.alforjadigital.ultimateupdater
 
 import kotlin.system.exitProcess
 
@@ -23,7 +23,7 @@ class InstallerService : IInstaller.Stub() {
 }
 
 object InstallCommand {
-    private val OURS = Regex("""content://com\.qtekfun\.ultimateupdater\.files/apk/[A-Za-z0-9._-]+\.apk""")
+    private val OURS = Regex("""content://com\.alforjadigital\.ultimateupdater\.files/apk/[A-Za-z0-9._-]+\.apk""")
 
     fun of(uri: String): List<String>? {
         if (!OURS.matches(uri)) return null
