@@ -19,7 +19,7 @@ data class Target(
             repo = "qtekfun/UltimateMaps",
             packageName = "com.alforjadigital.ultimatemaps.play",
             suffix = "-play.apk",
-            certificate = "3d6fcda74644ca3d45635f4082ee56ecc386c3cf3d69a3ec081e9821ec48bdf8",
+            certificate = "0bcf82c63ceecbcf8c3cceccbac1e422eb4707f76a916300e634ce7867ffa292",
         )
     }
 }
