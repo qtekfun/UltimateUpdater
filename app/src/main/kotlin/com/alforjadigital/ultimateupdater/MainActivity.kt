@@ -90,7 +90,7 @@ private fun UpdaterScreen(state: UiState, shizuku: ShizukuState, actions: Action
         val browser = LocalUriHandler.current
         TextButton(
             // A phone may have no browser: then there is nothing to open.
-            onClick = { runCatching { browser.openUri(SOURCE_URL) } },
+            onClick = { val _ = runCatching { browser.openUri(SOURCE_URL) } },
         ) { Text(stringResource(R.string.source_code)) }
     }
 }
