@@ -32,4 +32,5 @@
     <string name="nothing_to_install">No hay nada que instalar.</string>
     <string name="permission_first">Antes, da el permiso en el paso 1.</string>
     <string name="install_explained">Descarga el archivo, lo comprueba y abre el instalador de Android, donde confirmas.</string>
+    <string name="source_code">Código fuente</string>
 </resources>

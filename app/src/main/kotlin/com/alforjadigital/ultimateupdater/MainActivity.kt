@@ -26,12 +26,14 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -85,8 +87,15 @@ private fun UpdaterScreen(state: UiState, shizuku: ShizukuState, actions: Action
         PermissionCard(state, shizuku, actions)
         SearchCard(state, actions)
         InstallCard(state, shizuku, actions)
+        val browser = LocalUriHandler.current
+        TextButton(
+            // A phone may have no browser: then there is nothing to open.
+            onClick = { runCatching { browser.openUri(SOURCE_URL) } },
+        ) { Text(stringResource(R.string.source_code)) }
     }
 }
+
+private const val SOURCE_URL = "https://github.com/alforjadigital/UltimateUpdater"
 
 private class Actions(val allow: () -> Unit, val openShizuku: () -> Unit, val check: () -> Unit, val install: () -> Unit)
 
