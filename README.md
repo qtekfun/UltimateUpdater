@@ -2,7 +2,15 @@
 
 [Español](README.es.md)
 
-Updates the `play` build of [UltimateMaps](https://github.com/qtekfun/UltimateMaps) in a way that keeps it visible in Android Auto.
+[![CI](https://github.com/alforjadigital/UltimateUpdater/actions/workflows/ci.yml/badge.svg)](https://github.com/alforjadigital/UltimateUpdater/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/alforjadigital/UltimateUpdater?sort=semver)](https://github.com/alforjadigital/UltimateUpdater/releases/latest)
+
+<p align="center">
+  <a href="https://github.com/alforjadigital/UltimateUpdater/releases/latest"><img src="https://raw.githubusercontent.com/rubenpgrady/get-it-on-github/refs/heads/main/get-it-on-github.png" alt="Get it on GitHub" height="80"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/alforjadigital/UltimateUpdater"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="80"></a>
+</p>
+
+Updates the `play` build of [UltimateMaps](https://github.com/alforjadigital/UltimateMaps) in a way that keeps it visible in Android Auto.
 
 ## Why it exists
 
